@@ -1,0 +1,9 @@
+{
+  "id": "minecloud-velocity",
+  "name": "MineCloud Velocity",
+  "version": "1.0",
+  "main": "de.thephoenixpixel.minecloudvelocity.MineCloud_Velocity",
+  "api": "3.3.0",
+  "authors": ["ThePhoenixPixel"],
+  "description": "MineCloud Proxy Plugin für Velocity"
+}
