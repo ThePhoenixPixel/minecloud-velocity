@@ -44,8 +44,6 @@ public class PlayerJoinEvent {
 
                 event.setInitialServer(server.get());
 
-                plugin.getCloud().getEvents().onPlayerJoinServerEvent(player);
-
             } finally {
                 continuation.resume();
             }
@@ -54,7 +52,3 @@ public class PlayerJoinEvent {
 
     }
 }
-
-
-
-
